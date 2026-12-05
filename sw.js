@@ -1,5 +1,5 @@
 // Letter Call Timer service worker: keeps the whole app on the phone so it opens and runs offline.
-const CACHE = 'letter-call-04071c209c';
+const CACHE = 'letter-call-48a4242089';
 const ASSETS = [
   "./",
   "./index.html",
