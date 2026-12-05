@@ -1,6 +1,6 @@
 {
-  "name": "Letter Call Timer",
-  "short_name": "Letter Call",
+  "name": "Shad Letter Call Timer",
+  "short_name": "Shad Timer",
   "description": "HIIT reaction timer that calls random letters and digits in a British voice, with countdowns, beeps, cycles and rest.",
   "id": "/letter-call/",
   "start_url": "./",

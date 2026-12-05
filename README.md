@@ -7,7 +7,7 @@ A one-screen HIIT reaction timer for Android. It calls random letters (A–Z), d
 ## Install on Android
 1. Open the address above in Chrome.
 2. Tap **Install** at the top of the timer, or Chrome menu ⋮ → **Install app**.
-3. Start it from the home screen. It opens without the browser bar and works offline.
+3. Start it from the home screen, where it is called **Shad Timer** (Shad Letter Call Timer in full). It opens without the browser bar and works offline.
 
 ## What it does
 - Calls are letters, digits **or** colours (Letters / Digits / Colours tabs), one kind at a time; each kind remembers its own picks. Colours: red, orange, yellow, green, blue, purple, pink, brown, black, white; a colour call fills the display with that colour.
