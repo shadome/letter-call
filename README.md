@@ -33,6 +33,8 @@ A one-screen HIIT reaction timer for Android. It calls random letters (A–Z), d
 | `src/build.py` | Builds `index.html` and `sw.js` from the sources |
 | `src/tools/` | Scripts that regenerate the voice clips and the icons |
 
+The manifest's `id` is `/letter-call/`, this app's own address: it names the installed app, so it must stay the same, and another app on shadome.github.io must use its own (`/<repository>/`), never `./` or `/`, which would claim the whole site.
+
 ## Making a change
 Edit `src/template.html`, then run:
 
